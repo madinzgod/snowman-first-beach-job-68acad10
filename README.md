@@ -1,6 +1,8 @@
 # Snowman on His First Beach Job: The Melting Ice Cream Seller
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10)
+[![make.fun](https://make.fun/badge/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10.svg)](https://make.fun/competitions/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10)
+[![rank](https://make.fun/badge/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10/madinzgod/snowman-first-beach-job-68acad10/rank.svg)](https://make.fun/competitions/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10)
+[![reward](https://make.fun/badge/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10/madinzgod/snowman-first-beach-job-68acad10/reward.svg)](https://make.fun/competitions/u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10)
 
 One original square picture for the make.fun bounty
 `u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10`:
